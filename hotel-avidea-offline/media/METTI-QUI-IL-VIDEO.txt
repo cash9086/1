@@ -1,0 +1,2 @@
+Metti qui il video dell'intestazione con il nome hero-video.mp4 (MP4/H.264).
+Se il file non c'è, la pagina mostra l'immagine di copertina del sito.
